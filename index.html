@@ -15,7 +15,7 @@
         <p>Estudante de Engenharia de Computação</p>
     </header>
 
-    <img src="bianca.jpg" alt="Foto da Bianca Pacífico" class="profile-image">
+    <img src="bianca.jpg" alt="Foto da Bia" class="profile-image">
 
     <div class="content">
         <h2>Sobre Mim</h2>
@@ -24,10 +24,32 @@
         
         <p>Além de tecnologia, eu também gosto de ler livros, ir ao cinema e ouvir música.</p>
 
-        <button id="botao-misterioso" onclick="acaoMisteriosa()">Clique aqui</button>
+        <button id="botao-misterioso" onclick="abrirFoto()">Clique aqui</button>
+    </div>
+
+    <div id="overlay" onclick="fecharFoto()">
+        <img id="foto-grande" src="luna.jpg" alt="Foto da Luna">
+        <p>Clique para fechar</p>
     </div>
 
     <script>
+        function abrirFoto() {
+            const overlay = document.getElementById('overlay');
+            overlay.style.display = 'flex';
+            requestAnimationFrame(() => {
+                requestAnimationFrame(() => {
+                    overlay.classList.add('visivel');
+                });
+            });
+        }
+ 
+        function fecharFoto() {
+            const overlay = document.getElementById('overlay');
+            overlay.classList.remove('visivel');
+            setTimeout(() => {
+                overlay.style.display = 'none';
+            }, 500);
+        }
     </script>
 
 </body>
