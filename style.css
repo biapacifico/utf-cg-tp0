@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 24px;
+  background: #fff;
+  color: #333;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.profile-image {
+  display: block;
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 0 auto 24px;
+}
+
+.content p {
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+#botao-misterioso {
+  display: block;
+  margin-top: 20px;
+  padding: 10px 24px;
+  background: #333;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+#botao-misterioso:hover {
+  background: #555;
+}
